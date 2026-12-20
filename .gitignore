@@ -1,0 +1,9 @@
+# Programet e kompajluara
+server
+client
+*.o
+
+# Skedarë të përkohshëm
+*.log
+*~
+.vscode/
